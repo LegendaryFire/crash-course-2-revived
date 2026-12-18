@@ -10,7 +10,8 @@
   "Local multiplayer lobby without LiveGamer",
   "World Tour adds the player",
   "Save progress in the Xbox profile",
-  "Earn and spend stars offline"
+  "Earn and spend stars offline",
+  "Online profiles play like offline ones"
  ],
  "optional": [
   "Unlock all courses",
@@ -1427,6 +1428,143 @@
     {
      "address": "829ECE20",
      "bytes": "4b8ecedd"
+    }
+   ]
+  },
+  {
+   "name": "Online profiles play like offline ones",
+   "writes": [
+    {
+     "address": "82CF3800",
+     "bytes": "7d8802a6"
+    },
+    {
+     "address": "82CF3804",
+     "bytes": "9181fff8"
+    },
+    {
+     "address": "82CF3808",
+     "bytes": "9421ffa0"
+    },
+    {
+     "address": "82CF380C",
+     "bytes": "4bffa041"
+    },
+    {
+     "address": "82CF3810",
+     "bytes": "2f030002"
+    },
+    {
+     "address": "82CF3814",
+     "bytes": "409a0008"
+    },
+    {
+     "address": "82CF3818",
+     "bytes": "38600001"
+    },
+    {
+     "address": "82CF381C",
+     "bytes": "38210060"
+    },
+    {
+     "address": "82CF3820",
+     "bytes": "8181fff8"
+    },
+    {
+     "address": "82CF3824",
+     "bytes": "7d8803a6"
+    },
+    {
+     "address": "82CF3828",
+     "bytes": "4e800020"
+    },
+    {
+     "address": "82CF3830",
+     "bytes": "7d8802a6"
+    },
+    {
+     "address": "82CF3834",
+     "bytes": "9181fff8"
+    },
+    {
+     "address": "82CF3838",
+     "bytes": "9421ffa0"
+    },
+    {
+     "address": "82CF383C",
+     "bytes": "90a10050"
+    },
+    {
+     "address": "82CF3840",
+     "bytes": "4bffa14d"
+    },
+    {
+     "address": "82CF3844",
+     "bytes": "2c030000"
+    },
+    {
+     "address": "82CF3848",
+     "bytes": "41800028"
+    },
+    {
+     "address": "82CF384C",
+     "bytes": "81610050"
+    },
+    {
+     "address": "82CF3850",
+     "bytes": "814b0008"
+    },
+    {
+     "address": "82CF3854",
+     "bytes": "554a003c"
+    },
+    {
+     "address": "82CF3858",
+     "bytes": "914b0008"
+    },
+    {
+     "address": "82CF385C",
+     "bytes": "814b000c"
+    },
+    {
+     "address": "82CF3860",
+     "bytes": "2f0a0002"
+    },
+    {
+     "address": "82CF3864",
+     "bytes": "409a000c"
+    },
+    {
+     "address": "82CF3868",
+     "bytes": "39400001"
+    },
+    {
+     "address": "82CF386C",
+     "bytes": "914b000c"
+    },
+    {
+     "address": "82CF3870",
+     "bytes": "38210060"
+    },
+    {
+     "address": "82CF3874",
+     "bytes": "8181fff8"
+    },
+    {
+     "address": "82CF3878",
+     "bytes": "7d8803a6"
+    },
+    {
+     "address": "82CF387C",
+     "bytes": "4e800020"
+    },
+    {
+     "address": "825583B0",
+     "bytes": "4879b450"
+    },
+    {
+     "address": "8255896C",
+     "bytes": "4879aec5"
     }
    ]
   }

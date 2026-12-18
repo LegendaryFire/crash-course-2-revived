@@ -77,6 +77,8 @@ First screen is the course list. You race as your own avatar.
 
 ## What changes
 
+FRESHLABS: 177 machine code writes, and 10 patches. Including "Online profiles play like offline ones".
+
 In `default.xex` — the Title Update merged in (`0.0.0.5` → `0.0.2.5`), then 144 machine
 code writes from 9 patches: no Xbox Live log-in required, the shop and course list
 built without a LiveGamer object, no "service not available" kick, World Tour adds you

@@ -94,6 +94,7 @@ CONSOLE_PATCHES = [
     "World Tour adds the player",
     "Save progress in the Xbox profile",
     "Earn and spend stars offline",
+    "Online profiles play like offline ones",
 ]
 
 OPTIONAL = ["Unlock all courses", "Race solo (no AI racers)"]
