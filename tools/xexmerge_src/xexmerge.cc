@@ -169,7 +169,8 @@ static int lzxdelta_apply_patch(const uint8_t* patch, size_t patch_len,
         std::memset(dest + new_addr, 0, ulen);
         break;
       case 1:
-        std::memcpy(dest + new_addr, dest + old_addr, ulen);
+        // the ranges can overlap: a delta may shift a block by less than its length
+        std::memmove(dest + new_addr, dest + old_addr, ulen);
         break;
       default: {
         int r = lzx_decompress(p + 12, clen, dest + new_addr, ulen, window_size,

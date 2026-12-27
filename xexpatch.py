@@ -211,7 +211,24 @@ def merge_update(xexmerge, game_xex, tu_xexp, workdir=None):
         image = bytearray(f.read())
     with open(header_p, "rb") as f:
         header = bytearray(f.read())
+    check_merge(image, header)
     return image, header
+
+
+def check_merge(image, header):
+    """Refuse a merge whose pages are not the ones the updated header describes.
+
+    The header still carries Microsoft's own digests here, before any patch, so this
+    catches an xexmerge that ran without an error and still wrote a wrong image.
+    """
+    count, table, values = descriptors(header)
+    digests, head = page_chain(values, image)
+    sec = be32(header, 0x10)
+    bad = [i for i in range(count)
+           if bytes(header[table + i * 24 + 4:table + i * 24 + 24]) != digests[i]]
+    if bad or bytes(header[sec + 0x114:sec + 0x128]) != head:
+        raise RuntimeError(f"xexmerge wrote a corrupt image: {len(bad)} of {count} page digests "
+                           "do not match the update's header")
 
 
 def patch_writes(patch_file, enabled):
